@@ -2,13 +2,11 @@
 
 This repository contains the scripts and executables to compress and uncompress files in Android and all other necessary files for the Magisk module with compression tools.
 
-The repository also contains the binaries **cpio**, **pax**, and **tar**. These are not really compression tools but heavily used in Linux to create (compressed) archives
+The repository also contains the binaries **cpio**, **pax**, and **tar**. These are not really compression tools but heavily used in Linux to create (compressed) archives.
 
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only. The binaries should work in Android 13 and newer versions; they may also work in older Android versions.
 
-The binaries from the Magisk Module are installed in the directory **/system/bin** as long as they do not yet exist in that directory:
-
-The customize script of this Magisk Module moves all files for **/system/bin** that already exist in that directory (either in the Android OS or installed via an earlier loaded Magisk Module) to the directory **/system/bin/compression_tools**.
+The binaries from the Magisk Module are installed in the directory **/system/usr/bin**. 
 
 
 To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory /data/local/tmp or any other writable directory with execute permissions enabled.
@@ -171,6 +169,14 @@ Source: https://sourceware.org/bzip2
 - bzgrep (shell script)
 - bzdiff (shell script) 	
 
+## bzip3 1.5.5
+
+Source: https://github.com/iczelia/bzip3/
+
+**Executables**
+
+- bzip3
+- bunzip3
 
 ## compress 5.0 	
 
