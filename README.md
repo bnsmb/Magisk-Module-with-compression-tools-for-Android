@@ -1,4 +1,4 @@
-# compression-tools-for-Android
+# Magisk-Module-with-compression-tools-for-Android
 
 This repository contains the scripts and executables to compress and uncompress files in Android and all other necessary files for the Magisk module with compression tools.
 
@@ -16,7 +16,7 @@ To create a ZIP file with the Magisk Module you can also download the repository
 
 Or you fork this GitHub repository and use the GitHub Action **Release** to create a new release
 
-As of 23.12.2026 the repository contains these binaries and scripts:
+As of **23.12.2026** the repository contains these binaries and scripts:
 
 
 ## 7-Zip (z) 	26.06 	
@@ -250,7 +250,7 @@ Source: https://www.gnu.org/software/tar/
 **tar** is not really a compression tool but used a lot to create compressed files
 
 
-# unrar 	7.3
+## unrar 	7.3
 
 Source: https://www.rarlab.com/rar_add.htm
 
