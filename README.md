@@ -4,11 +4,15 @@ This repository contains the scripts and executables to compress and uncompress 
 
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only. The binaries should work in Android 13 and newer versions; they may also work in older Android versions.
 
-The binaries from the Magisk Module are installed in the directory **/system/bin**.
+The binaries from the Magisk Module are installed in the directory **/system/bin** as long as they do not yet exist in that directory:
+
+The customize script of this Magisk Module moves all files for **/system/bin** that already exist in that directory (either in the Android OS or installed via an earlier loaded Magisk Module) to the directory **/system/bin/compression_tools**.
+
 
 To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory /data/local/tmp or any other writable directory with execute permissions enabled.
 
 The changelog for the files in the repository is in the file <a href="./CHANGELOG">CHANGELOG</a>
+
 
 The ZIP file with the Magisk Module is on the release page, the filename is **compression_tools_<module_version>.zip**, for example: **compression_tools_2.0.0.zip**
 
