@@ -2,6 +2,8 @@
 
 This repository contains the scripts and executables to compress and uncompress files in Android and all other necessary files for the Magisk module with compression tools.
 
+The repository also contains the binaries **cpio**, **pax**, and **tar**. These are not really compression tools but heavily used in Linux to create (compressed) archives
+
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only. The binaries should work in Android 13 and newer versions; they may also work in older Android versions.
 
 The binaries from the Magisk Module are installed in the directory **/system/bin** as long as they do not yet exist in that directory:
@@ -187,6 +189,9 @@ Source: https://www.gnu.org/software/cpio/
 
 - cpio
 
+**cpio** is not really a compression tool but used a lot to create compressed files In the Unix world
+
+
 ## gnuzip 	1.15 	
 
 Source: https://ftp.gnu.org/gnu/gzip
@@ -216,7 +221,6 @@ Source: https://github.com/lz4/lz
 - lz4 	
 
 
-
 ## lzip 	1.26 	
 
 Source: https://www.nongnu.org/lzip/lzip.html
@@ -232,6 +236,16 @@ Source: https://www.lzop.org/ ,http://www.oberhumer.com/opensource/lzo/
 **Executables:**
 
 - lzop 	
+
+## pax 2024-08-17
+
+Source: http://deb.debian.org/debian/pool/main/p/pax/pax_20240817.orig.tar.gz
+
+**Executables**
+
+- pax
+
+**pax** is not really a compression tool but can be used like **tar** or **cpio** to create archive files that can be compressed
 
 
 ## pigz 	2.8
@@ -251,7 +265,7 @@ Source: https://www.gnu.org/software/tar/
 
 - tar
 
-**tar** is not really a compression tool but used a lot to create compressed files
+**tar** is not really a compression tool but used a lot to create compressed files in the Unix world
 
 
 ## unrar 	7.3
