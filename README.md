@@ -6,10 +6,13 @@ The repository also contains the binaries **cpio**, **pax**, and **tar**. These 
 
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only. The binaries should work in Android 13 and newer versions; they may also work in older Android versions.
 
-The binaries from the Magisk Module are installed in the directory **/system/usr/bin**. 
+The binaries from the Magisk Module are installed in the directory **/system/usr/bin**.
+This Magisk module does not contain any files for the **/system/bin** directory, since some of the binary files in this Magisk module already exist in the directory **/system/bin**  in various Android ROMs as symbolic links to **toybox** Overwriting these files would cause the Android OS to stop working.
+
+Note that for some of the scripts ih this Magisk Module the directory with the binaries; **/system/usr/bin**; must be in the PATH variable.
 
 
-To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory /data/local/tmp or any other writable directory with execute permissions enabled.
+To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory **/data/local/tmp** or any other writable directory with execute permissions enabled.
 
 The changelog for the files in the repository is in the file <a href="./CHANGELOG">CHANGELOG</a>
 
@@ -176,7 +179,7 @@ Source: https://github.com/iczelia/bzip3/
 **Executables**
 
 - bzip3
-- bunzip3
+- bunzip3 (shell script)
 
 ## compress 5.0 	
 
@@ -247,7 +250,7 @@ Source: https://www.lzop.org/ ,http://www.oberhumer.com/opensource/lzo/
 
 Source: http://deb.debian.org/debian/pool/main/p/pax/pax_20240817.orig.tar.gz
 
-**Executables**
+**Executables:**
 
 - pax
 
