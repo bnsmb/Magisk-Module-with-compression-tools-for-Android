@@ -175,6 +175,13 @@ Source: https://vapier.github.io/ncompress
 - compress
 - uncompress 	
 
+## cpio 2.15
+
+Source: https://www.gnu.org/software/cpio/
+
+**Executables**
+
+- cpio
 
 ## gnuzip 	1.15 	
 
@@ -196,7 +203,7 @@ Source: https://ftp.gnu.org/gnu/gzip
 - znew (shell script)
 
 
-## lz4 	1.10.0
+## lz4 	1.11.1
 
 Source: https://github.com/lz4/lz 	
 
@@ -225,11 +232,22 @@ Source: https://www.lzop.org/ ,http://www.oberhumer.com/opensource/lzo/
 
 ## pigz 	2.8
 
-Source: https://zlib.net/pigz/ 	1.0.0 	
+Source: https://zlib.net/pigz/
 
 **Executables:**
 
 - pigz
+
+
+## tar 1.35
+
+Source: https://www.gnu.org/software/tar/
+
+**Executables**
+
+- tar
+
+**tar** is not really a compression tool but used a lot to create compressed files
 
 
 # unrar 	7.3
@@ -251,13 +269,36 @@ Source: https://infozip.sourceforge.net/UnZip.html
 - unzipsfx 	
 
 
-## xz 	5.83 	
+## xz 	5.85 	
 
 Source: https://github.com/tukaani-project/xz
 
 **Executables:**
 
-- xz 	 	
+- xz
+- lzcat
+- lzcmp (shell script)
+- lzdiff (shell script)
+- lzegrep (shell script)
+- lzfgrep (shell script)
+- lzgrep (shell script)
+- lzless (shell script)
+- lzma
+- lzmadec
+- lzmainfo
+- lzmore (shell script)
+- unlzma
+- unxz
+- xz
+- xzcat (shell script)
+- xzcmp (shell script)
+- xzdec
+- xzdiff (shell script)
+- xzegrep (shell script)
+- xzfgrep (shell script)
+- xzgrep (shell script)
+- xzless (shell script)
+- xzmore (shell script)
 
 
 ## zip 3.0 	
