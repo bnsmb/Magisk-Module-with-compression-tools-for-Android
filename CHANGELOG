@@ -121,13 +121,13 @@ History
 
 23.12.2026 v2.0.0
   the binaries are now installed in /system/usr/bin only 
-  created the GitHub repository with the files for this Magisk Module
   added cpio 2.15
   added tar 1.35
   updated xz to version 5.8.5 
   added the additional tools and scripts from the xz source
   updated lz4 to version v1.11.1
   added bzip3 1.5.5 and the script bunzip3
-  added pax 
+  added pax 2024-08-17
+  created a GitHub repository for this Magisk Module: https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android
 
 
