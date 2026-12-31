@@ -26,7 +26,7 @@ Or you fork this GitHub repository and use the GitHub Action **Release** to crea
 As of **23.12.2026** the repository contains these binaries and scripts:
 
 
-## 7-Zip (z) 	26.06 	
+## 7-Zip (z) 	26.07 	
 
 Source: https://www.7-zip.org
 
@@ -42,9 +42,9 @@ The formats supported by **7zz** are:
 <details><summary><b>7zz i</b></summary>
 
   ```
-ASUS_I006D:/ $ 7zz i                                                                                                                                                                   
-#
-7-Zip (z) 26.06 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+27|ASUS_I006D:/data/local/tmp $ ./7zz_26.07 i
+
+7-Zip (z) 26.07 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-12-29
  64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768 temp_path:./
 
 
@@ -84,7 +84,7 @@ Formats:
     ......................  QCOW     qcow qcow2 qcow2c Q F I FB 00 00 00
     ...F..................  Rar      rar r00       R a r ! 1A 07 00
     ...F..................  Rar5     rar r00       R a r ! 1A 07 01 00
-    ......................  Rpm      rpm           ED AB EE DB
+    ......................  Rpm      rpm           ED AB EE DB 03 00 00
     K.....................  SWF      swf           F W S
     ....M.................  SWFc     swf (~.swf)   C W S  ||  Z W S
     ......................  Sparse   simg img      : FF & ED 01 00
@@ -149,16 +149,16 @@ Hashers:
       8      211 XXH64
       8        4 CRC64
      32      202 BLAKE2sp
-ASUS_I006D:/ $ #
+ASUS_I006D:/data/local/tmp $ 
 
 ```
 
 </details>
 
  
-**7zz** is a symbolic link for **7zz-26.06**. 
+**7zz** is a symbolic link for the dynamically linked 7zz binary.
 
-**7zz_26.04_static** is the statically linked binary
+**7zz_*_static** is the statically linked binary
 
 
 ## bzip2 	1.08
