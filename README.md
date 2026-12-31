@@ -32,8 +32,8 @@ Source: https://www.7-zip.org
 
 **Executables:**
 
-- 7zz-26.06
-- 7zz_26.06_static 	 	
+- 7zz-26.07
+- 7zz_26.07_static 	 	
 
 **7zz** is the swiss army knife for compressed files and supports most of the file compression formats.
 

@@ -1,6 +1,6 @@
 id=compression_tools
 name=compression tools
-version=2.0.0
+version=2.1.0_beta
 versionCode=3
 author=Bernd.Schemmer@gmx.de
 description=Compression tools for Android
